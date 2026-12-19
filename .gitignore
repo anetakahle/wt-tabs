@@ -1,0 +1,6 @@
+backups/
+hook-state/
+last-cleanup-plan.json
+*.bak
+__pycache__/
+*.pyc

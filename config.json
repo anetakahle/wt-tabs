@@ -1,0 +1,134 @@
+{
+  "akos_palette": {
+    "reels": {
+      "label": "Obsah & Reels",
+      "hex": "#FF9ED2",
+      "action_id": "User.wtTabs.color.reels",
+      "keys": "ctrl+alt+shift+f13",
+      "vk": 124,
+      "mods": ["ctrl", "alt", "shift"],
+      "aliases": ["content-reels", "obsah", "pink"]
+    },
+    "career": {
+      "label": "Kariéra & ML",
+      "hex": "#F6D08A",
+      "action_id": "User.wtTabs.color.career",
+      "keys": "ctrl+alt+shift+f14",
+      "vk": 125,
+      "mods": ["ctrl", "alt", "shift"],
+      "aliases": ["career-ml", "ml", "kariera", "gold", "yellow"]
+    },
+    "akos": {
+      "label": "Osobní projekty & AKOS",
+      "hex": "#93B8FF",
+      "action_id": "User.wtTabs.color.akos",
+      "keys": "ctrl+alt+shift+f15",
+      "vk": 126,
+      "mods": ["ctrl", "alt", "shift"],
+      "aliases": ["personal-projects", "blue", "modra"]
+    },
+    "timewise": {
+      "label": "Byznys & TimeWise",
+      "hex": "#C8A8FF",
+      "action_id": "User.wtTabs.color.timewise",
+      "keys": "ctrl+alt+shift+f16",
+      "vk": 127,
+      "mods": ["ctrl", "alt", "shift"],
+      "aliases": ["business-timewise", "byznys", "lavender"]
+    },
+    "health": {
+      "label": "Zdraví & Život",
+      "hex": "#8CE0A8",
+      "action_id": "User.wtTabs.color.health",
+      "keys": "alt+shift+f13",
+      "vk": 124,
+      "mods": ["alt", "shift"],
+      "aliases": ["health-life", "zdravi", "green", "zelena"]
+    },
+    "other": {
+      "label": "Ostatní / mimo téma",
+      "hex": "#808080",
+      "action_id": "User.wtTabs.color.other",
+      "keys": "ctrl+alt+shift+f18",
+      "vk": 129,
+      "mods": ["ctrl", "alt", "shift"],
+      "aliases": ["gray", "grey", "seda", "ostatni"]
+    },
+    "orange": {
+      "label": "Oranžová (původní)",
+      "hex": "#FF8C00",
+      "action_id": "User.wtTabs.color.orange",
+      "keys": "ctrl+alt+shift+f19",
+      "vk": 130,
+      "mods": ["ctrl", "alt", "shift"],
+      "aliases": ["oranzova"]
+    },
+    "cyan": {
+      "label": "Tyrkysová (původní)",
+      "hex": "#00FFFF",
+      "action_id": "User.wtTabs.color.cyan",
+      "keys": "ctrl+alt+shift+f20",
+      "vk": 131,
+      "mods": ["ctrl", "alt", "shift"],
+      "aliases": ["tyrkysova", "aqua"]
+    },
+    "purple": {
+      "label": "Fialová (původní)",
+      "hex": "#8A2BE2",
+      "action_id": "User.wtTabs.color.purple",
+      "keys": "ctrl+alt+shift+f21",
+      "vk": 132,
+      "mods": ["ctrl", "alt", "shift"],
+      "aliases": ["violet", "fialova"]
+    },
+    "red": {
+      "label": "Červená / urgentní",
+      "hex": "#DC2626",
+      "action_id": "User.wtTabs.color.red",
+      "keys": "ctrl+alt+shift+f22",
+      "vk": 133,
+      "mods": ["ctrl", "alt", "shift"],
+      "aliases": ["cervena", "urgent", "error"]
+    },
+    "clear": {
+      "label": "Reset barvy na výchozí",
+      "hex": null,
+      "action_id": "User.wtTabs.color.clear",
+      "keys": "ctrl+alt+shift+f23",
+      "vk": 134,
+      "mods": ["ctrl", "alt", "shift"],
+      "aliases": ["none", "reset", "default"]
+    }
+  },
+  "utility_actions": {
+    "open_renamer": {
+      "action_id": "User.wtTabs.openTabRenamer",
+      "keys": "ctrl+alt+shift+f24",
+      "vk": 135,
+      "mods": ["ctrl", "alt", "shift"]
+    },
+    "reset_title": {
+      "action_id": "User.wtTabs.resetTabTitle",
+      "keys": "alt+shift+f24",
+      "vk": 135,
+      "mods": ["alt", "shift"]
+    },
+    "open_color_picker": {
+      "action_id": "User.wtTabs.openTabColorPicker",
+      "keys": "alt+shift+f23",
+      "vk": 134,
+      "mods": ["alt", "shift"]
+    }
+  },
+  "agy_hook": {
+    "enabled": true,
+    "status_colors": {
+      "start": "#93B8FF",
+      "working": "#F6D08A",
+      "done": "#8CE0A8",
+      "error": "#DC2626"
+    },
+    "prefix_provider": "AGY",
+    "use_live_emoji": true
+  }
+}
